@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mí | Angel Manuel Moreno Avelino</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#141414">
+    <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@300;700;800;900&family=Barlow:wght@400;500&family=Space+Mono&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="index.html">A.M.M<span>.</span>A</a>
+        <nav id="nav">
+            <a href="index.html">Inicio</a>
+            <a href="sobre mi.html" class="active">Sobre mí</a>
+            <a href="enlace.html">Trabajos</a>
+            <a href="index.html">Contacto</a>
+            <a href="https://www.facebook.com/angelmanuel.morenoavelino" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/_.angxl._5/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@usuari0_sin_encontrar" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </nav>
+        <button id="menu-btn" aria-label="Abrir menú">☰</button>
+    </header>
+
+    <section class="bio">
+        <div class="hero-vertical" aria-hidden="true">SOBRE MÍ</div>
+
+        <div class="bio-photo">
+            <span class="barcode"></span>
+            <img src="fotos/manu.jpg" alt="Manuel con su cámara">
+            <div class="block"></div>
+            <svg class="swirl" viewBox="0 0 120 120" aria-hidden="true" style="--delay:1.6s">
+                <path d="M10 100 C 30 20, 60 20, 50 70 C 45 100, 90 90, 110 30"/>
+            </svg>
+        </div>
+
+        <div class="bio-text reveal">
+            <span class="mono section-label">01 — Perfil</span>
+            <h1>¡Hola! Soy <span class="scribble">Manuel
+                <svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true" style="--delay:.9s">
+                    <path d="M100 6 C 30 4, 4 28, 14 52 C 26 78, 170 80, 192 46 C 204 22, 160 2, 70 10"/>
+                </svg></span></h1>
+            <p>
+                Soy un creador visual apasionado por la fotografía, el video, el arte
+                y el diseño audiovisual. Cada proyecto que realizo es una oportunidad
+                para explorar nuevas formas de expresión, ya sea detrás de una cámara,
+                editando un cortometraje o desarrollando una pieza artística.
+            </p>
+            <p>
+                Me encanta capturar emociones, ambientes y momentos que conecten con las
+                personas. Mi objetivo es seguir creciendo creativamente, perfeccionar mis
+                habilidades y explorar nuevas formas de contar historias.
+            </p>
+            <ul class="about-list">
+                <li>✦ Fotógrafo</li>
+                <li>✦ Director &amp; camarógrafo</li>
+                <li>✦ Actor</li>
+            </ul>
+            <a href="enlace.html" class="email-box">Ver mis trabajos <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track"><span>Fotógrafo ✦ <b>Director</b> ✦ Camarógrafo ✦ <b>Actor</b> ✦ Ilustrador ✦ <b>Diseñador</b> ✦</span></div>
+    </div>
+
+    <section class="reveal">
+        <span class="mono section-label">02 — Lo que hago</span>
+        <h2 data-split>Disciplinas</h2>
+        <div class="skills" style="margin-top: 40px;">
+            <div class="skill"><span class="mono">01.</span><h3>Fotografía</h3><p>Arquitectura, retrato, naturaleza y calle.</p></div>
+            <div class="skill"><span class="mono">02.</span><h3>Video</h3><p>Cortometrajes: dirección, cámara, actuación y edición.</p></div>
+            <div class="skill"><span class="mono">03.</span><h3>Ilustración</h3><p>Dibujo y piezas artísticas a mano.</p></div>
+            <div class="skill"><span class="mono">04.</span><h3>Diseño</h3><p>Playeras, tazas y stickers.</p></div>
+        </div>
+    </section>
+
+    <footer class="mono">
+        <span>© 2025 Angel Manuel Moreno Avelino</span>
+        <a href="index.html#contacto" style="color: var(--lima); text-decoration: none;">Contacto →</a>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Fondo negro del portafolio -->
+  <rect width="32" height="32" rx="6" fill="#141414"/>
+  <!-- Franja tipo código de barras -->
+  <path fill="#d9f70f" d="M5 4h2v3H5zM8.5 4h1v3h-1zM11 4h2.5v3H11zM15 4h1v3h-1z"/>
+  <!-- Letra A condensada -->
+  <path fill="#d9f70f" fill-rule="evenodd" d="M7 27 L13 9 H18 L24 27 H19.6 L18.6 23.4 H12.4 L11.4 27 Z M13.5 19.6 H17.5 L15.5 12.6 Z"/>
+  <!-- Punto de A.M.M.A -->
+  <rect x="25" y="23" width="4" height="4" fill="#d9f70f"/>
+</svg>
