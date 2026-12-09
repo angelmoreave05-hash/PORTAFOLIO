@@ -1,0 +1,11 @@
+@charset "utf-8";
+/* CSS Document */
+.TextoCompleto{
+	font: bold;
+	color: hotpink;
+	text-align: center;
+	font-size: 100px;
+}
+.fondo{
+	background: #125AD8;
+}

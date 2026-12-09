@@ -1,0 +1,28 @@
+@charset "utf-8";
+/* CSS Document */
+body{
+	background: #FFF7D7;
+}
+select{
+	background-color: yellowgreen;
+	color: whitesmoke;
+	border: 2px solid #63FFBD;
+	border-radius: 10px;
+	padding: 10px 15px;
+	font-size: 1em;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+select:hover{
+	background-color: violet;
+	color: thistle;
+	border-color: turquoise;
+}
+
+h2{
+	text-align: center;
+	font: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	color: silver;
+}
+

@@ -1,0 +1,26 @@
+@charset "utf-8";
+/* CSS Document */
+/*.lista{
+	list-style-type:none;
+	padding: 0;
+	width: 250px;
+	margin: 20px auto;
+	font-family: 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'DejaVu Sans', Verdana, 'sans-serif';
+}
+
+.element{
+	background-color:bisque;
+	margin: 5px 0;
+	padding: 10px;
+	border: 1px #99C283;
+	border-radius: 6px;
+	transition: background-color 0.3;
+	color:yellowgreen;
+		
+}*/
+
+p,h2{
+	text-align: center;
+	font-weight: bolder;
+	color: steelblue;
+}
